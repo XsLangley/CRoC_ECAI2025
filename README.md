@@ -32,12 +32,12 @@ For quick reproduction of the CRoC(GIN) results in Yelp, you can type the follow
 
 To reproduce other reported results, you can specify the dataset, model and hyper-parameters, e.g., reproduce the results on **Amazon**:
 
-python main.py --model CRoCSAGE --dataset amazon --alpha 0.5 --gamma 0.2 --eta 0.5 --n_epoch 200
+`python main.py --model CRoCSAGE --dataset amazon --alpha 0.5 --gamma 0.2 --eta 0.5 --n_epoch 200`
 
 
 
 
-Note that **Yelp** and \*\*Amazon\*\* can be downloaded through DGL, while **T-Soc**, **T-Fin** and **DGraph-Fin** should be manually downloaded and placed under the ./dataset folder.
+Note that **Yelp** and **Amazon** can be downloaded through DGL, while **T-Soc**, **T-Fin** and **DGraph-Fin** should be manually downloaded and placed under the ./dataset folder.
 
 
 
